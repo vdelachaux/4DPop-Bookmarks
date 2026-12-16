@@ -1,9 +1,8 @@
 {
-	"# 🚧 DEV": {},
-	"♻️ LIBRAIRIES": {
-		"classes": [
-			"menu",
-			"menuBar"
+	"(♻️ LIBRAIRIES)": {},
+	"# 🚧 DEV": {
+		"methods": [
+			"UPDATE BUILD SETTINGS"
 		]
 	},
 	"📦 COMPONENT": {
@@ -30,5 +29,9 @@
 			"onDrop"
 		]
 	},
-	"trash": {}
+	"trash": {
+		"groups": [
+			"(♻️ LIBRAIRIES)"
+		]
+	}
 }

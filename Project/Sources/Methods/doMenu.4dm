@@ -16,20 +16,20 @@ var $o : Object
 var $folders; $optionals : Collection
 var $file : 4D:C1709.File
 var $databaseRoot; $folder : 4D:C1709.Folder
-var $application; $database; $menu; $project; $resources : cs:C1710.menu
+var $application; $database; $menu; $project; $resources : cs:C1710.ui.menu
 
 $folderIcon:="/RESOURCES/images/8.png"
 $version:=Application version:C493
 
 $databaseRoot:=Folder:C1567(fk database folder:K87:14; *)
 
-$database:=cs:C1710.menu.new()
-$database.append("MenusdatabaseFolder"; $databaseRoot.platformPath).icon($folderIcon)
+$database:=cs:C1710.ui.menu.new()
+$database.append(Localized string:C991("MenusdatabaseFolder"); $databaseRoot.platformPath).icon($folderIcon)
 
-$database.append("MenusDataFolder"; Folder:C1567("/DATA").platformPath).icon($folderIcon)
+$database.append(Localized string:C991("MenusDataFolder"); Folder:C1567("/DATA").platformPath).icon($folderIcon)
 
 $folder:=Folder:C1567(fk logs folder:K87:17; *)
-$database.append("Menuslogs"; $folder.platformPath).icon($folderIcon).enable($folder.exists)
+$database.append(Localized string:C991("Menuslogs"); $folder.platformPath).icon($folderIcon).enable($folder.exists)
 
 $database.line()
 
@@ -42,14 +42,14 @@ For each ($folder; $databaseRoot.folders().orderBy("name asc"))
 			//______________________________________________________
 		: ($folder.name="Project")
 			
-			$project:=cs:C1710.menu.new()
-			$project.append("MenusProject"; $databaseRoot.folder("Project").platformPath).icon($folderIcon)\
+			$project:=cs:C1710.ui.menu.new()
+			$project.append(Localized string:C991("MenusProject"); $databaseRoot.folder("Project").platformPath).icon($folderIcon)\
 				.line()
 			
 			$folder:=$databaseRoot.folder("Project/Sources/Classes")
 			$project.append("Classes"; $folder.platformPath).icon($folderIcon).enable($folder.exists)
 			
-			$project.append("DatabaseMethods"; $databaseRoot.folder("Project/Sources/DatabaseMethods").platformPath).icon($folderIcon)
+			$project.append(Localized string:C991("DatabaseMethods"); $databaseRoot.folder("Project/Sources/DatabaseMethods").platformPath).icon($folderIcon)
 			
 			$folder:=$databaseRoot.folder("Documentation")
 			$project.append("Documentation"; $folder.platformPath).icon($folderIcon).enable($folder.exists)
@@ -67,7 +67,7 @@ For each ($folder; $databaseRoot.folders().orderBy("name asc"))
 			//______________________________________________________
 		: ($folder.name="Resources")
 			
-			$resources:=cs:C1710.menu.new()
+			$resources:=cs:C1710.ui.menu.new()
 			$resources.append("Resources"; $folder.platformPath).icon($folderIcon)
 			
 			$folders:=$folder.folders()
@@ -95,6 +95,7 @@ For each ($folder; $databaseRoot.folders().orderBy("name asc"))
 				 | ($folder.name=Folder:C1567(fk web root folder:K87:15; *).name)
 				
 				$optionals.push($folder)
+				
 			End if 
 			
 			//______________________________________________________
@@ -116,23 +117,23 @@ If ($optionals.query("name = :1"; "Components").pop()=Null:C1517)\
 	
 	$database.line()
 	
-	$t:="<I"+Get localized string:C991("CommonAdd")+" "
+	$t:="<I"+Localized string:C991("CommonAdd")+" "
 	
 	If ($optionals.query("name = :1"; "Components").pop()=Null:C1517)
 		
-		$database.append($t+Get localized string:C991("Menuscomponents"); $databaseRoot.folder("Components").platformPath).icon("/RESOURCES/images/0.png")
+		$database.append($t+Localized string:C991("Menuscomponents"); $databaseRoot.folder("Components").platformPath).icon("/RESOURCES/images/0.png")
 		
 	End if 
 	
 	If ($optionals.query("name = :1"; "Macros v2").pop()=Null:C1517)
 		
-		$database.append($t+Get localized string:C991("Menusmacros"); $databaseRoot.folder("Macros v2").platformPath).icon("/RESOURCES/images/0.png")
+		$database.append($t+Localized string:C991("Menusmacros"); $databaseRoot.folder("Macros v2").platformPath).icon("/RESOURCES/images/0.png")
 		
 	End if 
 	
 	If ($optionals.query("name = :1"; $folder.name).pop()=Null:C1517)
 		
-		$database.append($t+Get localized string:C991("MenushtmlRootFolder"); $folder.platformPath).icon("/RESOURCES/images/0.png")
+		$database.append($t+Localized string:C991("MenushtmlRootFolder"); $folder.platformPath).icon("/RESOURCES/images/0.png")
 		
 	End if 
 	
@@ -141,7 +142,7 @@ If ($optionals.query("name = :1"; "Components").pop()=Null:C1517)\
 	
 End if 
 
-$application:=cs:C1710.menu.new()
+$application:=cs:C1710.ui.menu.new()
 $application.append("Menus4dApplication"; Application file:C491).icon("/RESOURCES/images/4D.png")\
 .line()
 
@@ -168,14 +169,13 @@ $application.line()
 $folder:=Folder:C1567(fk user preferences folder:K87:10).folder("4D Window Bounds v"+$version[[1]]+$version[[2]])
 $application.append("4D Window Bounds v"+$version[[1]]+$version[[2]]; $folder.platformPath).icon($folderIcon)
 
-$menu:=cs:C1710.menu.new()
+$menu:=cs:C1710.ui.menu.new()
 $menu.append("Menusdatabase"; $database).icon("/RESOURCES/images/database.png")\
 .append("Menus4dApplication"; $application).icon("/RESOURCES/images/4D.png")\
 .line()
 
-/*-------------------------
-User bookmaks
--------------------------*/
+
+// MARK:- User bookmaks
 $file:=File:C1566(getDataFilePath; fk platform path:K87:2)
 
 If ($file.exists)
@@ -244,19 +244,19 @@ If ($file.exists)
 		
 		DOM CLOSE XML:C722($root)
 		
-		$menu.line().append(Get localized string:C991("EditWindowTitle")+"..."; "Edit")
+		$menu.line().append(Localized string:C991("EditWindowTitle")+"..."; "Edit")
 		
 	End if 
 End if 
 
-$menu.popup()
+If (Not:C34($menu.popup().selected))
+	
+	return   // <NOTHING MORE TO DO>
+	
+End if 
 
+// MARK:- Run selected item
 Case of 
-		
-		//______________________________________________________
-	: (Not:C34($menu.selected))
-		
-		// <NOTHING MORE TO DO>
 		
 		//______________________________________________________
 	: ($menu.choice="Edit")

@@ -1,7 +1,5 @@
 //%attributes = {}
-var $action : Text
-
-$action:=Get selected menu item parameter:C1005
+var $action:=Get selected menu item parameter:C1005
 
 Case of 
 		//______________________________________________________

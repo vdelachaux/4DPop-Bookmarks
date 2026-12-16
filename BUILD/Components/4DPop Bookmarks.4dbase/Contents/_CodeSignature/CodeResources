@@ -14,7 +14,7 @@
 		</data>
 		<key>Resources/InfoPlist.strings</key>
 		<data>
-		5dXWkzulW4bmX5NsXowK2fMZ84U=
+		YG98Yxz/a9OGaBfLenDUeBAnGn4=
 		</data>
 		<key>Resources/en.lproj/Common.xlf</key>
 		<dict>
@@ -118,10 +118,6 @@
 		<data>
 		bMK88NxWL5ZjiMnjodYDZhB25mI=
 		</data>
-		<key>Resources/php.ini</key>
-		<data>
-		k19XBUSgTZQYyyqS4hg7ro0MBI8=
-		</data>
 	</dict>
 	<key>files2</key>
 	<dict>
@@ -129,20 +125,28 @@
 		<dict>
 			<key>cdhash</key>
 			<data>
-			13iOBeCDwPia0m/6p4J5Z/KvtOs=
+			vBD8hisWVG5o8UuxYhQtZrJS8/U=
 			</data>
 			<key>requirement</key>
 			<string>identifier "4DPop Bookmarks.4DZ" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = DYRKW64QA9</string>
 		</dict>
 		<key>Libraries/lib4d-arm64.dylib</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			7aM1PHEnnyRFiJlnlyE3O+NVLaQ=
+			</data>
 			<key>hash2</key>
 			<data>
-			qS26Pz5LyHmrU1MnwatDForVvEm8TW9XKOhb3uETHS8=
+			lbu07KFAAoffkmVTY61KyMgzdD33NJBjxqhkYKsov6c=
 			</data>
 		</dict>
 		<key>Resources/4DPop.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			kFFz5Fp2azP26M6Sq6WqQ2Yfv3I=
+			</data>
 			<key>hash2</key>
 			<data>
 			9Ppnonw5GQwF/pqNX80Cj5ooty8blYy30VVjg+D9JLI=
@@ -150,6 +154,10 @@
 		</dict>
 		<key>Resources/DefaultBookmarks.xml</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			XsoyJSKJ576v31cusKxVGvqV7GA=
+			</data>
 			<key>hash2</key>
 			<data>
 			m3bzRLSPmceqb3W+EpnaIJqdvOvMMmfFd7CoyakE4w4=
@@ -157,13 +165,21 @@
 		</dict>
 		<key>Resources/InfoPlist.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			YG98Yxz/a9OGaBfLenDUeBAnGn4=
+			</data>
 			<key>hash2</key>
 			<data>
-			rZE/ATGhN/hQ+J9gGp04s5kXR7TTyVa+4Zv77qQrs3s=
+			OcZN9RNVS1xyRf8Yd/qlrpk9a4w0uzrZmoEEBRT4XXM=
 			</data>
 		</dict>
 		<key>Resources/en.lproj/Common.xlf</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			l3+Ora6YrwMkIbbyCJWuJ/OAv2M=
+			</data>
 			<key>hash2</key>
 			<data>
 			sOB6NZWGs+9zxnPai3SY/JQF98ZRF+dlUgV4xSW5LSk=
@@ -173,6 +189,10 @@
 		</dict>
 		<key>Resources/en.lproj/Strings.xlf</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			EJyG/NbUL45sp6VDSjbsyZ20vl8=
+			</data>
 			<key>hash2</key>
 			<data>
 			10bKIFr+KwMf4EyvcT9jzb/Iebt3EiXNU2sLO1tT4T4=
@@ -182,6 +202,10 @@
 		</dict>
 		<key>Resources/fr.lproj/Common.xlf</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			2krXwfh2/t3tzVUjLL6EYX/OkOo=
+			</data>
 			<key>hash2</key>
 			<data>
 			W/TUxFn0MINRkkFYUz0kivx2KWW4O1P7xSYKJxuvaps=
@@ -191,6 +215,10 @@
 		</dict>
 		<key>Resources/fr.lproj/Strings.xlf</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			on3h/Nkaz15aXkvZPr3d4u4rtrI=
+			</data>
 			<key>hash2</key>
 			<data>
 			Bd8bl+qf/SWGK4P9VwQxWxLfL/+syNgnDdNKI3WnPY8=
@@ -200,6 +228,10 @@
 		</dict>
 		<key>Resources/images/0.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			72DHSM3EOaplpLJJpkskc/23ehA=
+			</data>
 			<key>hash2</key>
 			<data>
 			+M6cblEyzqsnNTizBfr0YH9Qx94rOiOwtJVvKAPYsQo=
@@ -207,6 +239,10 @@
 		</dict>
 		<key>Resources/images/1.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			WWxx5CLPfeWTO83qyWgheLHoFhA=
+			</data>
 			<key>hash2</key>
 			<data>
 			uc8EW+uTWPdM4xS291mBzVsmuKqHVYNf4+/p/UuZzZY=
@@ -214,6 +250,10 @@
 		</dict>
 		<key>Resources/images/13.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			I1EvrHD7JYGeHW2oJ05X9VEKYnE=
+			</data>
 			<key>hash2</key>
 			<data>
 			EYH3/i/yuQizBr0dVw7AnT2GKntd6hi/Xg3MpUUWk2o=
@@ -221,6 +261,10 @@
 		</dict>
 		<key>Resources/images/14.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			BaBCm3wbF7G8qBKIwfazb0crpVc=
+			</data>
 			<key>hash2</key>
 			<data>
 			KeX38M/l22yWsOgngyh3oTYgaonXFuhnHo75rkba3hY=
@@ -228,6 +272,10 @@
 		</dict>
 		<key>Resources/images/15.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			qw9T4e1YCBNe5YUZYAZWP1tdKJw=
+			</data>
 			<key>hash2</key>
 			<data>
 			5yaEGk5ggLGyRQlZv7jYKndeHbegp0YHJRc6WvA03TU=
@@ -235,6 +283,10 @@
 		</dict>
 		<key>Resources/images/16.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			XhsRzin3hg5hmoJBfS/izAa+wFw=
+			</data>
 			<key>hash2</key>
 			<data>
 			V+sFG3EhkvC16g6mNMInX4l2GggyNy5sSug/3LYQ1o8=
@@ -242,6 +294,10 @@
 		</dict>
 		<key>Resources/images/4D.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			ZzW7I893Uk3M5Ci3Q4panu70m/M=
+			</data>
 			<key>hash2</key>
 			<data>
 			3UozYGoBR6nMcmhFCDKB2eQKtQBiHoAEVJZVQlVSaAQ=
@@ -249,6 +305,10 @@
 		</dict>
 		<key>Resources/images/8.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			M4DEgznP7sIDU9L7yrAWmxG6qXk=
+			</data>
 			<key>hash2</key>
 			<data>
 			lLoVDB5sEIz8TUGo1KkK6x1VIYteA5TMZndijTWUrTo=
@@ -256,6 +316,10 @@
 		</dict>
 		<key>Resources/images/_14.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			Ga18XYwwo2v1emGM6s0Zn4LMoh0=
+			</data>
 			<key>hash2</key>
 			<data>
 			sMakjD33hCnaer6tDkbu0Oi4lFuPT19cp8hLFrHEA1s=
@@ -263,6 +327,10 @@
 		</dict>
 		<key>Resources/images/database.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			I+RP2+dledwXPXxPobAROOdjAdw=
+			</data>
 			<key>hash2</key>
 			<data>
 			DSi3+VD2FzQiZ4GnyhXDlwvfjNqMfrdCcP5Jc8sfhmc=
@@ -270,6 +338,10 @@
 		</dict>
 		<key>Resources/images/delete.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			V6Vyl0DHaOwQ6KaXv5oLkPB7t9k=
+			</data>
 			<key>hash2</key>
 			<data>
 			P+pQp9GZu5m3sLIwFPpQhjLQzm6p84f/RDMh30CJcOk=
@@ -277,6 +349,10 @@
 		</dict>
 		<key>Resources/ja.lproj/Common.xlf</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			uvUQ3l3G7qd5kd79eri4mBFUfk8=
+			</data>
 			<key>hash2</key>
 			<data>
 			Z8JMZjw5tqFC5V2zV/FQyzvCthMMy4H0jTWCpDFdH98=
@@ -286,6 +362,10 @@
 		</dict>
 		<key>Resources/ja.lproj/Strings.xlf</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			FdlRA3HXlV1Ir7gf43MustmVpqU=
+			</data>
 			<key>hash2</key>
 			<data>
 			w9Q/9yXQnqRZp1vVkAd7lMogAtTgOMBuX/RWqmDhj4w=
@@ -295,16 +375,13 @@
 		</dict>
 		<key>Resources/logo.svg</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			bMK88NxWL5ZjiMnjodYDZhB25mI=
+			</data>
 			<key>hash2</key>
 			<data>
 			cW1adRiAA28J8cpBpfYHyU+/3IJtOVYKex8cq/q/6eA=
-			</data>
-		</dict>
-		<key>Resources/php.ini</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			KdnvALbuRsYK2RHCW55uTOxGpTwAVSreXF0syXcZ4Ww=
 			</data>
 		</dict>
 	</dict>
